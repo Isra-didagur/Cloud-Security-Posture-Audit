@@ -1,0 +1,72 @@
+{
+  "phase": "AFTER",
+  "timestamp": "2026-12-27T15:10:39.331489Z",
+  "compliance_score_percent": 100.0,
+  "passed": 9,
+  "total": 9,
+  "findings": [
+    {
+      "control_id": "CIS-2.1.5",
+      "title": "S3 Block Public Access enabled",
+      "resource": "corp-confidential-data-lab",
+      "status": "PASS",
+      "detail": "All 4 flags enabled"
+    },
+    {
+      "control_id": "CIS-2.1.1",
+      "title": "S3 Default Encryption (SSE) enabled",
+      "resource": "corp-confidential-data-lab",
+      "status": "PASS",
+      "detail": "AES256 encryption configured"
+    },
+    {
+      "control_id": "CIS-2.1.3",
+      "title": "S3 Versioning enabled",
+      "resource": "corp-confidential-data-lab",
+      "status": "PASS",
+      "detail": "Status: Enabled"
+    },
+    {
+      "control_id": "CIS-2.1.5",
+      "title": "S3 Block Public Access enabled",
+      "resource": "corp-staging-insecure",
+      "status": "PASS",
+      "detail": "All 4 flags enabled"
+    },
+    {
+      "control_id": "CIS-2.1.1",
+      "title": "S3 Default Encryption (SSE) enabled",
+      "resource": "corp-staging-insecure",
+      "status": "PASS",
+      "detail": "AES256 encryption configured"
+    },
+    {
+      "control_id": "CIS-2.1.3",
+      "title": "S3 Versioning enabled",
+      "resource": "corp-staging-insecure",
+      "status": "PASS",
+      "detail": "Status: Enabled"
+    },
+    {
+      "control_id": "CIS-1.16",
+      "title": "No wildcard (* or s3:*) IAM policies",
+      "resource": "dev-intern-alex",
+      "status": "PASS",
+      "detail": "Least-privilege verified"
+    },
+    {
+      "control_id": "CIS-1.16",
+      "title": "No wildcard (* or s3:*) IAM policies",
+      "resource": "reporting-svc-bot",
+      "status": "PASS",
+      "detail": "Least-privilege verified"
+    },
+    {
+      "control_id": "CIS-5.2",
+      "title": "No unrestricted SSH (0.0.0.0/0:22)",
+      "resource": "sg-9f9d8b23bd5de7e54",
+      "status": "PASS",
+      "detail": "SSH restricted"
+    }
+  ]
+}
